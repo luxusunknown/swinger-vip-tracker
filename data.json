@@ -3392,6 +3392,16 @@
   },
   {
    "date": "2026-11-27",
+   "analyst": "SHOWTIME",
+   "ticker": "NVDA",
+   "win": true,
+   "entry": 1.12,
+   "exit": 0,
+   "pct": 100,
+   "dollar": 112
+  },
+  {
+   "date": "2026-11-27",
    "analyst": "JPM",
    "ticker": "SPY",
    "win": false,
@@ -3940,11 +3950,11 @@
   },
   {
    "date": "2026-11-27",
-   "totalTrades": 1,
-   "winRate": 0,
-   "totalGainsPct": -52.17,
-   "avgGainsPct": -52.17,
-   "totalProfit": -48
+   "totalTrades": 2,
+   "winRate": 50,
+   "totalGainsPct": 47.83,
+   "avgGainsPct": 23.91,
+   "totalProfit": 64
   }
  ]
 }
