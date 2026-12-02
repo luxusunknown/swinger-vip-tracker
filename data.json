@@ -3489,6 +3489,36 @@
    "exit": 2.82,
    "pct": 20,
    "dollar": 47
+  },
+  {
+   "date": "2026-12-02",
+   "analyst": "SCOTT",
+   "ticker": "MMM",
+   "win": true,
+   "entry": 2.55,
+   "exit": 3.19,
+   "pct": 25,
+   "dollar": 63.75
+  },
+  {
+   "date": "2026-12-02",
+   "analyst": "SCOTT",
+   "ticker": "TSLA",
+   "win": true,
+   "entry": 6.8,
+   "exit": 8.16,
+   "pct": 20,
+   "dollar": 136
+  },
+  {
+   "date": "2026-12-02",
+   "analyst": "JPM",
+   "ticker": "SPY",
+   "win": false,
+   "entry": 1.01,
+   "exit": 0.76,
+   "pct": -24.75,
+   "dollar": -25
   }
  ],
  "dailySummaries": [
@@ -4051,6 +4081,14 @@
    "totalGainsPct": 251.16,
    "avgGainsPct": 41.86,
    "totalProfit": 758.4
+  },
+  {
+   "date": "2026-12-02",
+   "totalTrades": 3,
+   "winRate": 66.67,
+   "totalGainsPct": 20.25,
+   "avgGainsPct": 6.75,
+   "totalProfit": 174.75
   }
  ]
 }
