@@ -3519,6 +3519,56 @@
    "exit": 0.76,
    "pct": -24.75,
    "dollar": -25
+  },
+  {
+   "date": "2026-12-03",
+   "analyst": "SCOTT",
+   "ticker": "MRVL",
+   "win": true,
+   "entry": 4.65,
+   "exit": 8.14,
+   "pct": 75,
+   "dollar": 348.75
+  },
+  {
+   "date": "2026-12-03",
+   "analyst": "SCOTT",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 1.4,
+   "exit": 0.56,
+   "pct": 60,
+   "dollar": 84
+  },
+  {
+   "date": "2026-12-03",
+   "analyst": "SCOTT",
+   "ticker": "PEP",
+   "win": true,
+   "entry": 2.35,
+   "exit": 3.76,
+   "pct": 60,
+   "dollar": 141
+  },
+  {
+   "date": "2026-12-03",
+   "analyst": "SCOTT",
+   "ticker": "TSLA",
+   "win": true,
+   "entry": 6.8,
+   "exit": 8.5,
+   "pct": 25,
+   "dollar": 170
+  },
+  {
+   "date": "2026-12-03",
+   "analyst": "JPM",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 0.92,
+   "exit": 1.11,
+   "pct": 20.65,
+   "dollar": 19
   }
  ],
  "dailySummaries": [
@@ -4089,6 +4139,14 @@
    "totalGainsPct": 20.25,
    "avgGainsPct": 6.75,
    "totalProfit": 174.75
+  },
+  {
+   "date": "2026-12-03",
+   "totalTrades": 5,
+   "winRate": 100,
+   "totalGainsPct": 240.65,
+   "avgGainsPct": 48.13,
+   "totalProfit": 762.75
   }
  ]
 }
