@@ -3569,6 +3569,56 @@
    "exit": 1.11,
    "pct": 20.65,
    "dollar": 19
+  },
+  {
+   "date": "2026-12-04",
+   "analyst": "JPM",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 0.98,
+   "exit": 2.45,
+   "pct": 150,
+   "dollar": 147
+  },
+  {
+   "date": "2026-12-04",
+   "analyst": "SHOWTIME",
+   "ticker": "SOXL",
+   "win": true,
+   "entry": 1.31,
+   "exit": 0.38,
+   "pct": 70.99,
+   "dollar": 93
+  },
+  {
+   "date": "2026-12-04",
+   "analyst": "SHOWTIME",
+   "ticker": "NBIS",
+   "win": true,
+   "entry": 2.15,
+   "exit": 1.09,
+   "pct": 49.3,
+   "dollar": 106
+  },
+  {
+   "date": "2026-12-04",
+   "analyst": "SHOWTIME",
+   "ticker": "SOXL",
+   "win": true,
+   "entry": 1.81,
+   "exit": 0.98,
+   "pct": 45.86,
+   "dollar": 83
+  },
+  {
+   "date": "2026-12-04",
+   "analyst": "SWINGER",
+   "ticker": "QQQ",
+   "win": true,
+   "entry": 2.12,
+   "exit": 2.76,
+   "pct": 30,
+   "dollar": 63.6
   }
  ],
  "dailySummaries": [
@@ -4147,6 +4197,14 @@
    "totalGainsPct": 240.65,
    "avgGainsPct": 48.13,
    "totalProfit": 762.75
+  },
+  {
+   "date": "2026-12-04",
+   "totalTrades": 5,
+   "winRate": 100,
+   "totalGainsPct": 346.15,
+   "avgGainsPct": 69.23,
+   "totalProfit": 492.6
   }
  ]
 }
