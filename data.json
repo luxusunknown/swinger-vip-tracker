@@ -3769,6 +3769,36 @@
    "exit": 1.29,
    "pct": -42,
    "dollar": -93.24
+  },
+  {
+   "date": "2026-12-09",
+   "analyst": "SWINGER",
+   "ticker": "SLV",
+   "win": true,
+   "entry": 1.47,
+   "exit": 2.57,
+   "pct": 75,
+   "dollar": 110.25
+  },
+  {
+   "date": "2026-12-09",
+   "analyst": "SWINGER",
+   "ticker": "QQQ",
+   "win": false,
+   "entry": 3.55,
+   "exit": 3.3,
+   "pct": -7,
+   "dollar": -24.85
+  },
+  {
+   "date": "2026-12-09",
+   "analyst": "JPM",
+   "ticker": "SPY",
+   "win": false,
+   "entry": 1.12,
+   "exit": 0.81,
+   "pct": -27.68,
+   "dollar": -31
   }
  ],
  "dailySummaries": [
@@ -4371,6 +4401,14 @@
    "totalGainsPct": 1036.81,
    "avgGainsPct": 86.4,
    "totalProfit": 1285.98
+  },
+  {
+   "date": "2026-12-09",
+   "totalTrades": 3,
+   "winRate": 33.33,
+   "totalGainsPct": 40.32,
+   "avgGainsPct": 13.44,
+   "totalProfit": 54.4
   }
  ]
 }
