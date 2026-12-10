@@ -3679,6 +3679,36 @@
    "exit": 0.81,
    "pct": -27.68,
    "dollar": -31
+  },
+  {
+   "date": "2026-12-10",
+   "analyst": "CLUTCH",
+   "ticker": "TSLA",
+   "win": true,
+   "entry": 2.7,
+   "exit": 3.78,
+   "pct": 40,
+   "dollar": 108
+  },
+  {
+   "date": "2026-12-10",
+   "analyst": "SCOTT",
+   "ticker": "AMD",
+   "win": true,
+   "entry": 6.9,
+   "exit": 8.63,
+   "pct": 25,
+   "dollar": 172.5
+  },
+  {
+   "date": "2026-12-10",
+   "analyst": "SCOTT",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 2.8,
+   "exit": 3.42,
+   "pct": 22,
+   "dollar": 61.6
   }
  ],
  "dailySummaries": [
@@ -4281,6 +4311,14 @@
    "totalGainsPct": 40.32,
    "avgGainsPct": 13.44,
    "totalProfit": 54.4
+  },
+  {
+   "date": "2026-12-10",
+   "totalTrades": 3,
+   "winRate": 100,
+   "totalGainsPct": 87,
+   "avgGainsPct": 29,
+   "totalProfit": 342.1
   }
  ]
 }
