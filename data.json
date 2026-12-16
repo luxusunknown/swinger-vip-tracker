@@ -3829,6 +3829,56 @@
    "exit": 0.78,
    "pct": -50,
    "dollar": -77.5
+  },
+  {
+   "date": "2026-12-16",
+   "analyst": "SHOWTIME",
+   "ticker": "RKLB",
+   "win": true,
+   "entry": 1,
+   "exit": 0.18,
+   "pct": 82,
+   "dollar": 82
+  },
+  {
+   "date": "2026-12-16",
+   "analyst": "CLUTCH",
+   "ticker": "GOOGL",
+   "win": true,
+   "entry": 1,
+   "exit": 1.6,
+   "pct": 60,
+   "dollar": 60
+  },
+  {
+   "date": "2026-12-16",
+   "analyst": "JPM",
+   "ticker": "SPY",
+   "win": false,
+   "entry": 1.06,
+   "exit": 0.78,
+   "pct": -26.42,
+   "dollar": -28
+  },
+  {
+   "date": "2026-12-16",
+   "analyst": "SCOTT",
+   "ticker": "MU",
+   "win": false,
+   "entry": 10.25,
+   "exit": 7.17,
+   "pct": -30,
+   "dollar": -307.5
+  },
+  {
+   "date": "2026-12-16",
+   "analyst": "SCOTT",
+   "ticker": "AMD",
+   "win": false,
+   "entry": 4.85,
+   "exit": 1.46,
+   "pct": -70,
+   "dollar": -339.5
   }
  ],
  "dailySummaries": [
@@ -4463,6 +4513,14 @@
    "totalGainsPct": 435,
    "avgGainsPct": 87,
    "totalProfit": 667
+  },
+  {
+   "date": "2026-12-16",
+   "totalTrades": 5,
+   "winRate": 40,
+   "totalGainsPct": 15.58,
+   "avgGainsPct": 3.12,
+   "totalProfit": -533
   }
  ]
 }
