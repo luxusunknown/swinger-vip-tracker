@@ -3879,6 +3879,56 @@
    "exit": 1.46,
    "pct": -70,
    "dollar": -339.5
+  },
+  {
+   "date": "2026-12-17",
+   "analyst": "SCOTT",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 0.61,
+   "exit": 0.98,
+   "pct": 60,
+   "dollar": 36.6
+  },
+  {
+   "date": "2026-12-17",
+   "analyst": "SCOTT",
+   "ticker": "VLO",
+   "win": true,
+   "entry": 4.1,
+   "exit": 5.74,
+   "pct": 40,
+   "dollar": 164
+  },
+  {
+   "date": "2026-12-17",
+   "analyst": "SCOTT",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 0.65,
+   "exit": 0.91,
+   "pct": 40,
+   "dollar": 26
+  },
+  {
+   "date": "2026-12-17",
+   "analyst": "JPM",
+   "ticker": "SPY",
+   "win": false,
+   "entry": 1.04,
+   "exit": 0.65,
+   "pct": -37.5,
+   "dollar": -39
+  },
+  {
+   "date": "2026-12-17",
+   "analyst": "CLUTCH",
+   "ticker": "ANT",
+   "win": false,
+   "entry": 2.8,
+   "exit": 1.4,
+   "pct": -50,
+   "dollar": -140
   }
  ],
  "dailySummaries": [
@@ -4521,6 +4571,14 @@
    "totalGainsPct": 15.58,
    "avgGainsPct": 3.12,
    "totalProfit": -533
+  },
+  {
+   "date": "2026-12-17",
+   "totalTrades": 5,
+   "winRate": 60,
+   "totalGainsPct": 52.5,
+   "avgGainsPct": 10.5,
+   "totalProfit": 47.6
   }
  ]
 }
