@@ -3929,6 +3929,36 @@
    "exit": 1.4,
    "pct": -50,
    "dollar": -140
+  },
+  {
+   "date": "2026-12-18",
+   "analyst": "CLUTCH",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 1,
+   "exit": 5.3,
+   "pct": 430,
+   "dollar": 430
+  },
+  {
+   "date": "2026-12-18",
+   "analyst": "CLUTCH",
+   "ticker": "SNDK",
+   "win": false,
+   "entry": 1.99,
+   "exit": 0,
+   "pct": -100,
+   "dollar": -199
+  },
+  {
+   "date": "2026-12-18",
+   "analyst": "SCOTT",
+   "ticker": "VLO",
+   "win": true,
+   "entry": 4.1,
+   "exit": 7.58,
+   "pct": 85,
+   "dollar": 348.5
   }
  ],
  "dailySummaries": [
@@ -4579,6 +4609,14 @@
    "totalGainsPct": 52.5,
    "avgGainsPct": 10.5,
    "totalProfit": 47.6
+  },
+  {
+   "date": "2026-12-18",
+   "totalTrades": 3,
+   "winRate": 66.67,
+   "totalGainsPct": 415,
+   "avgGainsPct": 138.33,
+   "totalProfit": 579.5
   }
  ]
 }
