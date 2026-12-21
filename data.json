@@ -3959,6 +3959,66 @@
    "exit": 7.58,
    "pct": 85,
    "dollar": 348.5
+  },
+  {
+   "date": "2026-12-21",
+   "analyst": "CLUTCH",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 0.59,
+   "exit": 1.56,
+   "pct": 165,
+   "dollar": 97.35
+  },
+  {
+   "date": "2026-12-21",
+   "analyst": "CLUTCH",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 1.7,
+   "exit": 2.62,
+   "pct": 54,
+   "dollar": 91.8
+  },
+  {
+   "date": "2026-12-21",
+   "analyst": "JPM",
+   "ticker": "QQQ",
+   "win": true,
+   "entry": 1.07,
+   "exit": 1.93,
+   "pct": 80.37,
+   "dollar": 86
+  },
+  {
+   "date": "2026-12-21",
+   "analyst": "JPM",
+   "ticker": "QQQ",
+   "win": false,
+   "entry": 1,
+   "exit": 0.68,
+   "pct": -32,
+   "dollar": -32
+  },
+  {
+   "date": "2026-12-21",
+   "analyst": "SHOWTIME",
+   "ticker": "SKHY",
+   "win": true,
+   "entry": 0.92,
+   "exit": 0.33,
+   "pct": 64.13,
+   "dollar": 59
+  },
+  {
+   "date": "2026-12-21",
+   "analyst": "SCOTT",
+   "ticker": "XOM",
+   "win": true,
+   "entry": 2.15,
+   "exit": 2.69,
+   "pct": 25,
+   "dollar": 0.54
   }
  ],
  "dailySummaries": [
@@ -4617,6 +4677,14 @@
    "totalGainsPct": 415,
    "avgGainsPct": 138.33,
    "totalProfit": 579.5
+  },
+  {
+   "date": "2026-12-21",
+   "totalTrades": 6,
+   "winRate": 83.33,
+   "totalGainsPct": 356.5,
+   "avgGainsPct": 59.42,
+   "totalProfit": 302.69
   }
  ]
 }
