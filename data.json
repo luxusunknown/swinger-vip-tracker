@@ -4059,6 +4059,16 @@
    "exit": 6.2,
    "pct": -50,
    "dollar": -620
+  },
+  {
+   "date": "2026-12-23",
+   "analyst": "SWINGER",
+   "ticker": "QQQ",
+   "win": false,
+   "entry": 1.1,
+   "exit": 0.9,
+   "pct": -18.18,
+   "dollar": -20
   }
  ],
  "dailySummaries": [
@@ -4733,6 +4743,14 @@
    "totalGainsPct": 80,
    "avgGainsPct": 20,
    "totalProfit": -407
+  },
+  {
+   "date": "2026-12-23",
+   "totalTrades": 1,
+   "winRate": 0,
+   "totalGainsPct": -18.18,
+   "avgGainsPct": -18.18,
+   "totalProfit": -20
   }
  ]
 }
