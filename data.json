@@ -4069,6 +4069,46 @@
    "exit": 0.9,
    "pct": -18.18,
    "dollar": -20
+  },
+  {
+   "date": "2026-12-24",
+   "analyst": "SCOTT",
+   "ticker": "SNDK",
+   "win": true,
+   "entry": 6,
+   "exit": 7.5,
+   "pct": 25,
+   "dollar": 150
+  },
+  {
+   "date": "2026-12-24",
+   "analyst": "SCOTT",
+   "ticker": "SNDK",
+   "win": false,
+   "entry": 1.35,
+   "exit": 0,
+   "pct": -100,
+   "dollar": -135
+  },
+  {
+   "date": "2026-12-24",
+   "analyst": "SWINGER",
+   "ticker": "QQQ",
+   "win": false,
+   "entry": 3.4,
+   "exit": 0,
+   "pct": -100,
+   "dollar": -340
+  },
+  {
+   "date": "2026-12-24",
+   "analyst": "CLUTCH",
+   "ticker": "INTC",
+   "win": false,
+   "entry": 0.91,
+   "exit": 0,
+   "pct": -100,
+   "dollar": -91
   }
  ],
  "dailySummaries": [
@@ -4751,6 +4791,14 @@
    "totalGainsPct": -18.18,
    "avgGainsPct": -18.18,
    "totalProfit": -20
+  },
+  {
+   "date": "2026-12-24",
+   "totalTrades": 4,
+   "winRate": 25,
+   "totalGainsPct": -275,
+   "avgGainsPct": -68.75,
+   "totalProfit": -416
   }
  ]
 }
