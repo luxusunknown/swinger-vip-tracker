@@ -4109,6 +4109,36 @@
    "exit": 0,
    "pct": -100,
    "dollar": -91
+  },
+  {
+   "date": "2026-12-28",
+   "analyst": "SCOTT",
+   "ticker": "XOM",
+   "win": true,
+   "entry": 2.12,
+   "exit": 4.3,
+   "pct": 102.83,
+   "dollar": 218
+  },
+  {
+   "date": "2026-12-28",
+   "analyst": "CLUTCH",
+   "ticker": "QQQ",
+   "win": true,
+   "entry": 0.89,
+   "exit": 1.11,
+   "pct": 25,
+   "dollar": 22.25
+  },
+  {
+   "date": "2026-12-28",
+   "analyst": "CLUTCH",
+   "ticker": "SPY",
+   "win": false,
+   "entry": 0.41,
+   "exit": 0.2,
+   "pct": -50,
+   "dollar": -20.5
   }
  ],
  "dailySummaries": [
@@ -4799,6 +4829,14 @@
    "totalGainsPct": -275,
    "avgGainsPct": -68.75,
    "totalProfit": -416
+  },
+  {
+   "date": "2026-12-28",
+   "totalTrades": 3,
+   "winRate": 66.67,
+   "totalGainsPct": 77.83,
+   "avgGainsPct": 25.94,
+   "totalProfit": 219.75
   }
  ]
 }
