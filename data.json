@@ -4139,6 +4139,36 @@
    "exit": 0.2,
    "pct": -50,
    "dollar": -20.5
+  },
+  {
+   "date": "2026-12-29",
+   "analyst": "SCOTT",
+   "ticker": "XOM",
+   "win": true,
+   "entry": 2.12,
+   "exit": 4.77,
+   "pct": 125,
+   "dollar": 265
+  },
+  {
+   "date": "2026-12-29",
+   "analyst": "SCOTT",
+   "ticker": "CRWV",
+   "win": true,
+   "entry": 3.35,
+   "exit": 4.02,
+   "pct": 20,
+   "dollar": 67
+  },
+  {
+   "date": "2026-12-29",
+   "analyst": "SWINGER",
+   "ticker": "QQQ",
+   "win": false,
+   "entry": 1.06,
+   "exit": 0.83,
+   "pct": -21.7,
+   "dollar": -23
   }
  ],
  "dailySummaries": [
@@ -4837,6 +4867,14 @@
    "totalGainsPct": 77.83,
    "avgGainsPct": 25.94,
    "totalProfit": 219.75
+  },
+  {
+   "date": "2026-12-29",
+   "totalTrades": 3,
+   "winRate": 66.67,
+   "totalGainsPct": 123.3,
+   "avgGainsPct": 41.1,
+   "totalProfit": 309
   }
  ]
 }
