@@ -4169,6 +4169,36 @@
    "exit": 0.83,
    "pct": -21.7,
    "dollar": -23
+  },
+  {
+   "date": "2026-12-30",
+   "analyst": "SCOTT",
+   "ticker": "MU",
+   "win": true,
+   "entry": 1.27,
+   "exit": 2.6,
+   "pct": 105,
+   "dollar": 133.35
+  },
+  {
+   "date": "2026-12-30",
+   "analyst": "SCOTT",
+   "ticker": "JNJ",
+   "win": false,
+   "entry": 5.05,
+   "exit": 4.39,
+   "pct": -13,
+   "dollar": -65.65
+  },
+  {
+   "date": "2026-12-30",
+   "analyst": "SWINGER",
+   "ticker": "QQQ",
+   "win": false,
+   "entry": 2.17,
+   "exit": 1.41,
+   "pct": -35,
+   "dollar": -75.95
   }
  ],
  "dailySummaries": [
@@ -4875,6 +4905,14 @@
    "totalGainsPct": 123.3,
    "avgGainsPct": 41.1,
    "totalProfit": 309
+  },
+  {
+   "date": "2026-12-30",
+   "totalTrades": 3,
+   "winRate": 33.33,
+   "totalGainsPct": 57,
+   "avgGainsPct": 19,
+   "totalProfit": -8.25
   }
  ]
 }
