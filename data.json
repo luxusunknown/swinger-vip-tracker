@@ -4199,6 +4199,26 @@
    "exit": 1.41,
    "pct": -35,
    "dollar": -75.95
+  },
+  {
+   "date": "2026-12-31",
+   "analyst": "SCOTT",
+   "ticker": "MU",
+   "win": true,
+   "entry": 1.27,
+   "exit": 5.08,
+   "pct": 300,
+   "dollar": 381
+  },
+  {
+   "date": "2026-12-31",
+   "analyst": "SCOTT",
+   "ticker": "SPY",
+   "win": true,
+   "entry": 0.59,
+   "exit": 0.12,
+   "pct": 80,
+   "dollar": 47.2
   }
  ],
  "dailySummaries": [
@@ -4913,6 +4933,14 @@
    "totalGainsPct": 57,
    "avgGainsPct": 19,
    "totalProfit": -8.25
+  },
+  {
+   "date": "2026-12-31",
+   "totalTrades": 2,
+   "winRate": 100,
+   "totalGainsPct": 380,
+   "avgGainsPct": 190,
+   "totalProfit": 428.2
   }
  ]
 }
